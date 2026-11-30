@@ -6,7 +6,7 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=jee-van-kumar&label=Profile%20Views&color=0e75b6&style=flat" alt="jee-van-kumar" />
-  <a href="https://linkedin.com/in/jee-van-kumar-b14841323">
+  <a href="https://linkedin.com/in/jeevan-kumar-avishakula">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0e75b6?style=flat&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:jk6802286@gmail.com">
